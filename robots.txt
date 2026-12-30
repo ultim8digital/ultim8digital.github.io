@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ultim8digital.github.io/im-bored/sitemap.xml
+Sitemap: https://ultim8digital.github.io/physics/sitemap.xml
+Sitemap: https://ultim8digital.github.io/periodic-table/sitemap.xml
+Sitemap: https://ultim8digital.github.io/biology/sitemap.xml
+Sitemap: https://ultim8digital.github.io/algebra/sitemap.xml
+Sitemap: https://ultim8digital.github.io/geometry/sitemap.xml
+Sitemap: https://ultim8digital.github.io/geography/sitemap.xml
+Sitemap: https://ultim8digital.github.io/unlocky/sitemap.xml
+Sitemap: https://ultim8digital.github.io/runbase/sitemap.xml
